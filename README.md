@@ -12,7 +12,7 @@ The site is a single-page React app with three sections:
 
 ## Tech stack
 
-- React 18 + TypeScript
+- React 19 + TypeScript
 - Vite
 - Tailwind CSS
 - React Router
